@@ -5,6 +5,12 @@ Each version's section becomes the description of its GitHub release.
 
 ## [Unreleased]
 
+## [1.1.3] — Édition française
+
+- Interface en français par défaut, avec le français, l’anglais et le russe dans les paramètres.
+- Guide français pour installer le sélecteur et copier les conversations Claude Code entre comptes.
+- Les mises à jour proviennent des versions publiées sur le fork.
+
 ## [1.1.2] — 2026-11-14
 
 Most of these fixes come from [@z6gg](https://github.com/z6gg) in [#6](https://github.com/Piwqust/claude-switcher/pull/6). Thank you!

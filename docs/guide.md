@@ -1,8 +1,8 @@
 # User guide
 
-Everything Claude Profile Switcher can do, in the order you are likely to need it. For the short version, see the [README](../README.md). For what happens under the hood, see [How it works](how-it-works.md).
+Everything Claude Profile Switcher can do, in the order you are likely to need it. For the short version, see the [README](../README.en.md). For what happens under the hood, see [How it works](how-it-works.md).
 
-<sub>[Русский](guide.ru.md)</sub>
+<sub>[Français](guide.fr.md) · [Русский](guide.ru.md)</sub>
 
 - [Install](#install)
 - [The picker](#the-picker)
@@ -198,7 +198,7 @@ Errors are shown in a window and written to `%LOCALAPPDATA%\ClaudeProfiles\switc
 <details>
 <summary><b>The interface is in the wrong language</b></summary>
 
-By default it follows the Windows display language: Russian when Windows is in Russian, English otherwise. Settings → Language → **English** or **Русский** pins one.
+This fork defaults to French. Settings → Language lets you choose **Français**, **English**, **Русский**, or follow Windows.
 </details>
 
 ## Uninstall
